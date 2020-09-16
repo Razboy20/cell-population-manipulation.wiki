@@ -17,7 +17,7 @@
 * Static numbers to create circles, can be decimals or integers; ex: `10`
 
 **Examples:**
-* `a == b` Where `a` is the same distance from the cell as `b` is.\
+* `a == b` Where `a` is the same distance from the cell as `b` is.
 * `a > b and c < d` Pretty obvious, where `a` is greater than `b` from the cell, and `c` must also be less than `d` from the cell.
 * `a == b or a > b and c > b` **Without using parenthesis, `or` has higher precedence, so it is interpreted as: `(a == b) or ((a > b) and (c > b))`**
 * `a == 10` Where `a` is ~10 units away from the cell, creating a circle around leader cell `a`.
